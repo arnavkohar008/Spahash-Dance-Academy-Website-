@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spahash Dance Academy - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header stays fixed and never reloads -->
+  <header class="site-header">
+    <h1>Spahash Dance Academy</h1>
+    <p>Learn, Express, and Shine on Every Beat</p>
+  </header>
+
+  <!-- Navigation bar using hash links (#/...) -->
+  <nav class="navbar">
+    <a href="#/home" class="nav-link">Home</a>
+    <a href="#/classes" class="nav-link">Classes</a>
+    <a href="#/instructors" class="nav-link">Instructors</a>
+    <a href="#/contact" class="nav-link">Contact</a>
+  </nav>
+
+  <!-- Main container where JavaScript loads each view -->
+  <main id="app" class="container"></main>
+
+  <!-- TEMPLATE 1: HOME VIEW -->
+  <template id="home-tpl">
+    <section class="view-box">
+      <h2 tabindex="-1">Welcome to Spahash Dance Academy</h2>
+      <p>
+        We are a friendly neighborhood dance studio offering classes for kids, teens, and adults.
+      </p>
+
+      <img src="images/image.png" alt="Spahash Dance Academy Banner" class="banner-img">
+
+      <div class="info-row">
+        <div class="info-box">
+          <h3>Beginner Friendly</h3>
+          <p>No prior dance experience needed. Our instructors teach every step slowly and clearly.</p>
+        </div>
+        <div class="info-box">
+          <h3>Flexible Batches</h3>
+          <p>Morning, evening, and weekend batches available for school and college students.</p>
+        </div>
+        <div class="info-box">
+          <h3>Annual Showcase</h3>
+          <p>Perform live on stage every winter in front of family and friends.</p>
+        </div>
+      </div>
+
+      <p class="cta-area">
+        <a href="#/classes" class="btn">Explore Class Schedule</a>
+        <a href="#/contact" class="btn btn-outline">Book a Free Trial</a>
+      </p>
+    </section>
+  </template>
+
+  <!-- TEMPLATE 2: CLASSES VIEW (Table filled from classes.json) -->
+  <template id="classes-tpl">
+    <section class="view-box">
+      <h2 tabindex="-1">Our Dance Classes &amp; Schedule</h2>
+      <table class="class-table">
+        <thead>
+          <tr>
+            <th>Class Name</th>
+            <th>Style</th>
+            <th>Level</th>
+            <th>Days &amp; Time</th>
+            <th>Instructor</th>
+            <th>Monthly Fee</th>
+          </tr>
+        </thead>
+        <tbody id="classes-body">
+          <tr>
+            <td colspan="6">Loading classes...</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </template>
+
+  <!-- TEMPLATE 3: INSTRUCTORS VIEW (Cards filled from instructors.json) -->
+  <template id="instructors-tpl">
+    <section class="view-box">
+      <h2 tabindex="-1">Meet Our Instructors</h2>
+
+      <div id="instructors-list" class="card-container">
+        <p>Loading instructors...</p>
+      </div>
+    </section>
+  </template>
+
+  <!-- TEMPLATE 4: CONTACT VIEW (Form with validation, does not change URL) -->
+  <template id="contact-tpl">
+    <section class="view-box">
+      <h2 tabindex="-1">Contact &amp; Free Trial Registration</h2>
+      <p>Fill out the form below to book a free trial class. Submitting will show a confirmation without reloading.</p>
+
+      <form id="contact-form" class="contact-form">
+        <label for="student-name">Your Full Name:</label>
+        <input type="text" id="student-name" placeholder="Enter your name" required>
+
+        <label for="student-email">Email Address:</label>
+        <input type="email" id="student-email" placeholder="Enter your email" required>
+
+        <label for="dance-choice">Preferred Dance Style:</label>
+        <select id="dance-choice">
+          <option value="Bollywood">Bollywood Freestyle</option>
+          <option value="Hip-Hop">Urban Hip-Hop</option>
+          <option value="Kathak">Kathak Classical</option>
+          <option value="Contemporary">Contemporary Flow</option>
+          <option value="Salsa">Salsa Partner Dance</option>
+        </select>
+
+        <label for="student-msg">Message:</label>
+        <textarea id="student-msg" rows="4" placeholder="Write your question or preferred timing..." required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+
+      <p id="form-status" class="status-msg"></p>
+    </section>
+  </template>
+
+  <!-- TEMPLATE 5: 404 PAGE NOT FOUND VIEW -->
+  <template id="notfound-tpl">
+    <section class="view-box">
+      <h2 tabindex="-1">404 - Page Not Found</h2>
+      <p>Sorry, the page hash you entered does not exist in our website.</p>
+      <p><a href="#/home" class="btn">Go Back to Home</a></p>
+    </section>
+  </template>
+
+  <!-- Footer stays fixed and never reloads -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Spahash Dance Academy | Mumbai, India</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

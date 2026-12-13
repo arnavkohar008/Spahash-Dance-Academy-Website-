@@ -1,0 +1,197 @@
+/* Basic reset and clean font */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f6f4fa;
+  color: #222222;
+  line-height: 1.6;
+}
+
+/* Header */
+.site-header {
+  background-color: #3b1e54;
+  color: white;
+  text-align: center;
+  padding: 24px 15px;
+}
+
+.site-header p {
+  color: #e2d4f0;
+  margin-top: 5px;
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: #261238;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 12px;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+
+.nav-link:hover {
+  background-color: #542e75;
+}
+
+/* Highlighted style for the active navigation link */
+.nav-link.active {
+  background-color: #e94560;
+  font-weight: bold;
+}
+
+/* Main Content Box */
+.container {
+  max-width: 960px;
+  margin: 25px auto;
+  padding: 0 15px;
+  min-height: 65vh;
+}
+
+.view-box {
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #dddddd;
+}
+
+.view-box h2 {
+  color: #3b1e54;
+  margin-bottom: 10px;
+}
+
+.banner-img {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 18px 0;
+}
+
+/* Home Info Boxes */
+.info-row {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.info-box {
+  flex: 1;
+  min-width: 220px;
+  background-color: #f9f6fc;
+  padding: 15px;
+  border-radius: 6px;
+  border-left: 4px solid #e94560;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background-color: #e94560;
+  color: white;
+  padding: 10px 18px;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.btn:hover {
+  background-color: #c9324b;
+}
+
+.btn-outline {
+  background-color: #3b1e54;
+  margin-left: 8px;
+}
+
+/* Classes Table */
+.class-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.class-table th,
+.class-table td {
+  border: 1px solid #cccccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.class-table th {
+  background-color: #3b1e54;
+  color: white;
+}
+
+/* Instructor Cards */
+.card-container {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.card {
+  flex: 1;
+  min-width: 200px;
+  background-color: #f9f6fc;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+}
+
+.card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Contact Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 480px;
+  margin-top: 15px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 9px;
+  border: 1px solid #bbbbbb;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.status-msg {
+  margin-top: 12px;
+  font-weight: bold;
+  color: green;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #261238;
+  color: #dddddd;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}

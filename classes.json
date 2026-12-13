@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Bollywood Freestyle",
+    "style": "Bollywood",
+    "level": "Beginner",
+    "days": "Monday & Wednesday",
+    "time": "5:00 PM - 6:00 PM",
+    "instructor": "Aarohi Sharma",
+    "fee": "Rs. 1,500 / month"
+  },
+  {
+    "id": 2,
+    "name": "Urban Hip-Hop Basics",
+    "style": "Hip-Hop",
+    "level": "Beginner",
+    "days": "Tuesday & Thursday",
+    "time": "6:00 PM - 7:00 PM",
+    "instructor": "Rohan Kulkarni",
+    "fee": "Rs. 1,800 / month"
+  },
+  {
+    "id": 3,
+    "name": "Kathak Foundation",
+    "style": "Classical",
+    "level": "All Levels",
+    "days": "Monday & Friday",
+    "time": "4:00 PM - 5:00 PM",
+    "instructor": "Meera Patil",
+    "fee": "Rs. 2,000 / month"
+  },
+  {
+    "id": 4,
+    "name": "Contemporary Flow",
+    "style": "Contemporary",
+    "level": "Intermediate",
+    "days": "Wednesday & Saturday",
+    "time": "5:30 PM - 6:30 PM",
+    "instructor": "Dev Verma",
+    "fee": "Rs. 2,200 / month"
+  },
+  {
+    "id": 5,
+    "name": "Salsa Partner Dance",
+    "style": "Latin / Salsa",
+    "level": "Beginner",
+    "days": "Saturday & Sunday",
+    "time": "11:00 AM - 12:30 PM",
+    "instructor": "Aarohi Sharma",
+    "fee": "Rs. 2,500 / month"
+  },
+  {
+    "id": 6,
+    "name": "Street Locking & Popping",
+    "style": "Hip-Hop",
+    "level": "Intermediate",
+    "days": "Friday & Saturday",
+    "time": "7:00 PM - 8:00 PM",
+    "instructor": "Rohan Kulkarni",
+    "fee": "Rs. 2,000 / month"
+  }
+]

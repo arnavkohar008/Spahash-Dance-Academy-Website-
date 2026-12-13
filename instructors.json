@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Aarohi Sharma",
+    "specialty": "Bollywood & Salsa",
+    "experience": "7 Years",
+    "qualification": "Certified Latin & Stage Choreographer",
+    "bio": "Aarohi focuses on high-energy rhythm, musicality, and helping beginners build stage confidence.",
+    "image": "images/instructor1.png"
+  },
+  {
+    "id": 2,
+    "name": "Rohan Kulkarni",
+    "specialty": "Hip-Hop & Street Dance",
+    "experience": "6 Years",
+    "qualification": "National Street Dance Champion",
+    "bio": "Rohan teaches grooves, footwork, and isolations in a fun step-by-step way for all age groups.",
+    "image": "images/instructor2.png"
+  },
+  {
+    "id": 3,
+    "name": "Meera Patil",
+    "specialty": "Kathak & Semi-Classical",
+    "experience": "10 Years",
+    "qualification": "Visharad in Kathak",
+    "bio": "Meera blends traditional footwork and expressions with graceful storytelling.",
+    "image": "images/instructor3.png"
+  },
+  {
+    "id": 4,
+    "name": "Dev Verma",
+    "specialty": "Contemporary & Jazz",
+    "experience": "5 Years",
+    "qualification": "Diploma in Modern Dance Arts",
+    "bio": "Dev trains students in body balance, floor work, and expressive modern choreography.",
+    "image": "images/instructor4.png"
+  }
+]
